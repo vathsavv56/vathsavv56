@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- TOP IMAGE FROM vathsavv56/vathsavv56 -->
-  <img src="vathsavv56.png" alt="Header image" />
+  <img src="shot-18.png" alt="Header image" />
 
   <br><br>
 
